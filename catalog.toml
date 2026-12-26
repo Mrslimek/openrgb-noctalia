@@ -1,8 +1,8 @@
 [[plugin]]
 id           = "maylton/openrgb-noctalia"
 name         = "OpenRGB Noctalia"
-version      = "0.1.1"
-plugin_api   = 26
+version      = "0.1.2"
+plugin_api   = 48
 author       = "Maylton Fernandes"
 license      = "MIT"
 icon         = "palette"
